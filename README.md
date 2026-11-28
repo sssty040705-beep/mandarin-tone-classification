@@ -44,17 +44,26 @@ These findings demonstrate that classification accuracy alone can conceal substa
 
 ## 4. Research Materials and Code
 
-The accompanying materials include the research report, experimental code, numerical results and visualisations.
+### Dataset Access
 
-The experimental code has been successfully executed, and the corresponding outputs are provided alongside it to facilitate inspection of the experimental pipeline and findings.
+This project uses the Tone Perfect: Multimodal Database for Mandarin Chinese, developed by Michigan State University. The original audio files are not included in this repository.
+
+To obtain the dataset:
+
+1. Visit the official Tone Perfect website: https://d.lib.msu.edu/tone
+2. Request a batch download through the data access request form, specifying your intended non-commercial research or educational use.
+3. Once access is granted, download and extract the dataset.
+4. Organise the Tone 1 and Tone 2 audio files into folders named `1/` and `2/`, respectively, in the project directory.
+
+Please follow the dataset's terms of use and citation requirements.
 
 ### Running the Experiments
 
-1. Install the required Python dependencies:
+1. Install the required dependencies:
 
    `pip install -r requirements_tone_cp.txt`
 
-2. Ensure that the training data folders (`1/` and `2/`) and the `continuum_stimuli/` folder are located in the project directory.
+2. Ensure that the `1/`, `2/` and `continuum_stimuli/` folders are located in the project directory.
 
 3. Run the experimental script:
 
@@ -62,7 +71,7 @@ The experimental code has been successfully executed, and the corresponding outp
 
 4. Numerical results and visualisations can be found in the `results/` directory.
 
-The code has been tested successfully, and the generated outputs are included for reference.
+The code has been successfully tested, and the experimental outputs are included in this repository for reference without requiring users to download the dataset or rerun the experiments.
 
 ## 5. Purpose of Access
 
