@@ -1,0 +1,7 @@
+numpy
+torch>=2.0
+librosa>=0.10
+praat-parselmouth
+scipy
+matplotlib>=3.6
+soundfile
